@@ -9,17 +9,10 @@
     padding: 0;
 }
 
-:root {
-    --font-display-top: "Anton", sans-serif;
-    --font-display-link: "Bebas Neue", sans-serif;
-    --menu-flip: #ff3b00;
-    --background: #0a0ab3;
-    --font-display-bottom: "Anton", sans-serif;
-}
 
 body {
-    background: #f2f1ee;
-    color: #1a1a1f;
+    background: var(--display-background);
+    color: var(--font-display);
 }
 
 
@@ -120,7 +113,7 @@ section h1 span:nth-child(2) {
     position: fixed;
     inset: 0;
     z-index: 90;
-    background: var(--background);
+    background: var(--overlay-background);
     display: flex;
     flex-direction: column;
     pointer-events: none;
